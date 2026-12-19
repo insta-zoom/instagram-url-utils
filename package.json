@@ -1,0 +1,38 @@
+{
+  "name": "instagram-url-utils",
+  "version": "1.0.0",
+  "description": "Zero-dependency parser, classifier and normalizer for public Instagram URLs, with tracking-parameter removal and username validation. No network requests.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "instagram",
+    "url",
+    "parser",
+    "normalizer",
+    "canonical",
+    "username",
+    "validation"
+  ],
+  "author": "InstaZoom (https://insta-zoom.de)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/insta-zoom/instagram-url-utils.git"
+  },
+  "homepage": "https://insta-zoom.de",
+  "bugs": {
+    "url": "https://github.com/insta-zoom/instagram-url-utils/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
