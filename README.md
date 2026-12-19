@@ -98,6 +98,6 @@ A single leading `@` is ignored.
 
 ---
 
-Maintained by [InstaZoom](https://insta-zoom.de), a free Instagram media downloader for photos, videos, Reels and Stories.
+Maintained by [InstaZoom](https://insta-zoom.de) — free German [Instagram Profile Picture Viewer](https://insta-zoom.de/) and [Instagram Story Viewer](https://insta-zoom.de/instagram-story-viewer/).
 
 Not affiliated with or endorsed by Instagram or Meta.
